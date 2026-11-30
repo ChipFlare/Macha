@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Macha</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https: http: data:">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="frame"></div><canvas id="glowcv"></canvas>
+<aside id="side">
+  <div id="top"><button data-act="vertical" data-ic="panel" title="Hide sidebar (Ctrl+B)"></button><button data-nav="back" data-ic="back" title="Back"></button><button data-nav="forward" data-ic="fwd" title="Forward"></button><button data-nav="reload" data-ic="reload" title="Reload"></button><span class="grow"></span><button id="bLib" data-ic="clock" title="History (Ctrl+H)"></button><button id="bDl" data-ic="download" title="Downloads (Ctrl+J)"></button><button id="bSet" data-ic="sliders" title="Settings"></button></div>
+  <div id="pill"><b id="sec" hidden>Not secure</b><input id="addr" placeholder="Search or enter address" spellcheck="false" autocomplete="off"></div>
+  <button id="wsBtn" class="btn" hidden>Add to Macha</button>
+  <div id="sug" hidden></div>
+  <div id="pins"></div><div id="spname"></div><div id="list"></div>
+  <div id="foot"><div id="spaces"></div><button id="addSp" data-ic="plus" title="New space"></button><span class="grow"></span>
+    <button data-act="reader" data-ic="book" title="Reading mode (Ctrl+Shift+R)"></button>
+    <button data-act="adblock" data-ic="shield" id="shield" title="Ad blocker"></button>
+    <button data-act="panel" data-ic="chat" title="Assistant"></button></div>
+</aside>
+<button id="reopen" data-act="vertical" data-ic="panel" title="Show sidebar"></button>
+<aside id="panel"><div class="ph"><button id="pClear" data-ic="plus" title="New chat"></button><div class="pt"><b>Assistant</b><small id="pModel">Not connected</small></div><button id="pSet" data-ic="sliders" title="AI settings"></button></div>
+  <div id="pctx" class="pctx" hidden></div><div id="chat"></div>
+  <div class="pbox"><div class="pf"><input id="ask" placeholder="Ask about this page..." autocomplete="off"><button id="send" data-ic="send" title="Send"></button></div>
+    <div class="ptog"><button id="tPage" class="tg on" title="Let the assistant read this page"></button><button id="tAgent" class="tg" title="Let the assistant click and type for you"></button></div>
+    <input type="checkbox" id="ctx" checked hidden><input type="checkbox" id="agent" hidden></div></aside>
+<div id="spot" hidden><div class="sp-box"><div class="sp-in"><span class="sp-ic"></span><input id="spq" placeholder="Search or enter address" spellcheck="false" autocomplete="off"><span id="spmode"></span></div><div id="spl"></div><div class="sp-foot"><span><kbd>Enter</kbd> open</span><span><kbd>Up</kbd><kbd>Down</kbd> choose</span><span><kbd>Esc</kbd> close</span></div></div></div>
+<div id="finder" hidden><input id="fq" placeholder="Find an open tab" spellcheck="false"><div id="fl"></div></div>
+<div id="ov" hidden><div id="card"></div></div>
+<div id="welcome" hidden><div id="slides"></div><div class="dots"></div><button id="next">Continue</button></div>
+<script src="schema.js"></script><script src="glow.js"></script><script src="app.js"></script></body></html>
