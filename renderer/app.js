@@ -148,7 +148,7 @@ const V = {
   performance(b) { const c = st.cfg; b.append(row('On startup', h('div', { className: 'chips' }, ...[['continue', 'Continue where I left off'], ['new', 'Open a new tab']].map(([k, l]) => h('button', { className: 'chip' + (c.startup === k ? ' on' : ''), textContent: l, onclick: () => m.send('cfg', { startup: k }) })))),
     row('Fast start', tog('Load restored tabs only when opened', c.lazy, () => m.send('cfg', { lazy: !c.lazy }))), row('Preload', tog('Connect to sites as you type', c.preload, () => m.send('cfg', { preload: !c.preload })))); },
   developers(b) { b.append(h('button', { className: 'btn ghost', textContent: 'Toggle DevTools for this tab', onclick: () => { hide(); m.send('devtools'); } }), h('button', { className: 'btn ghost', textContent: 'Open data folder', onclick: () => m.send('open-data') })); },
-  async about(b) { const v = await m.invoke('about'); b.append(h('div', { className: 'logo', style: 'width:64px;height:64px;margin:8px 0' }), h('h2', { textContent: 'Macha ' + v.macha }), h('small', { textContent: `Chromium ${v.chrome}  |  Electron ${v.electron}` }),
+  async about(b) { const v = await m.invoke('about'); b.append(h('div', { className: 'logo', style: 'width:64px;height:64px;margin:8px 0' }, h('img', { src: '../build/ico.png', alt: 'Macha' })), h('h2', { textContent: 'Macha ' + v.macha }), h('small', { textContent: `Chromium ${v.chrome}  |  Electron ${v.electron}` }),
     h('small', { textContent: 'Design inspired by Yab (Apache License 2.0). Macha is independent and not affiliated with Yab. Toolbar icons: Lucide (ISC).' }), h('button', { className: 'btn ghost', textContent: 'Reset all settings', onclick: () => m.send('cfg-reset') })); }
 };
 function ctl(r, c) { const [, , key, type, , def, ex] = r, v = c[key] == null ? def : c[key], send = x => m.send('cfg', { [key]: x });
@@ -175,7 +175,7 @@ Object.assign(V, {
           h('button', { className: 'ib txt', title: 'Remove every visit to ' + host, textContent: 'Forget site', onclick: e => { e.stopPropagation(); m.send('hist-del', { host }); all = all.filter(y => histHost(y.url) !== host); draw(); } }),
           h('button', { className: 'ib', title: 'Remove from history', onclick: e => { e.stopPropagation(); m.send('hist-del', { url: x.url }); all = all.filter(y => y.url !== x.url); draw(); } }, svg('trash')))); }); };
     q.oninput = draw; draw(); b.append(q, h('div', { className: 'chips tools' }, sel, h('button', { className: 'btn ghost', textContent: 'Clear', onclick: () => { if (sel.value === '0') { m.send('hist-clear'); all = []; } else { m.send('hist-del', { since: +sel.value }); all = all.filter(x => x.t < Date.now() - (+sel.value)); } draw(); } })), l); },
-  async about(b) { const v = await m.invoke('about'), msg = h('small'); b.append(h('div', { className: 'logo', style: 'width:64px;height:64px;margin:4px 0' }), h('h2', { textContent: 'Macha ' + v.macha }), h('small', { textContent: `Chromium ${v.chrome}  |  Electron ${v.electron}` }),
+  async about(b) { const v = await m.invoke('about'), msg = h('small'); b.append(h('div', { className: 'logo', style: 'width:64px;height:64px;margin:4px 0' }, h('img', { src: '../build/ico.png', alt: 'Macha' })), h('h2', { textContent: 'Macha ' + v.macha }), h('small', { textContent: `Chromium ${v.chrome}  |  Electron ${v.electron}` }),
     h('small', { textContent: 'Design inspired by Yab (Apache License 2.0). Macha is independent and not affiliated with Yab. Toolbar icons: Lucide (ISC).' }),
     h('div', { className: 'chips' }, h('button', { className: 'btn ghost', textContent: 'Export settings', onclick: async () => msg.textContent = await m.invoke('cfg-export') }), h('button', { className: 'btn ghost', textContent: 'Import settings', onclick: async () => msg.textContent = await m.invoke('cfg-import') }), h('button', { className: 'btn ghost', textContent: 'Reset all settings', onclick: () => m.send('cfg-reset') })), msg); }
 });
@@ -297,7 +297,7 @@ function dotGrid(c) {
   const pav = emojiBtn('🙂'), pnm = h('input', { className: 'fld', placeholder: 'Your name' }), emo = emojiBtn('🏠'), nm = h('input', { className: 'fld', value: 'Personal' });
   const look1 = h('div', { className: 'look' }), look2 = h('div', { className: 'look' });
   const T = (t, s) => [h('h2', { textContent: t }), h('p', { textContent: s })];
-  const S = [h('div', {}, h('div', { className: 'logo' }), h('h1', { textContent: 'Macha' }), h('p', { textContent: 'A small, quiet browser.' })),
+  const S = [h('div', {}, h('div', { className: 'logo' }, h('img', { src: '../build/ico.png', alt: 'Macha' })), h('h1', { textContent: 'Macha' }), h('p', { textContent: 'A small, quiet browser.' })),
     h('div', {}, ...T('Create your profile.', 'Kept on this computer. No sign-up needed.'), h('div', { className: 'form' }, h('label', { textContent: 'You' }), h('div', { className: 'row2' }, pav, pnm), h('label', { textContent: 'Your first space' }), h('div', { className: 'row2' }, emo, nm))),
     h('div', {}, ...T('Connect your agent.', 'Choose Claude, ChatGPT, Gemini or your own, with your own API key.'), aiForm(null, null, true)),
     h('div', {}, ...T('Make it yours.', 'Where your tabs go, and what the page sits on.'), look1),
@@ -343,3 +343,61 @@ $('#tPage').onclick = () => { $('#ctx').checked = !$('#ctx').checked; syncTg(); 
 function ctxPill() { const a = last.find(t => t.active), box = $('#pctx'); box.replaceChildren(); if (!a || !$('#ctx').checked) { box.hidden = true; return; } box.hidden = false;
   box.append(fav(a), h('div', { className: 'pc-t' }, h('b', { textContent: a.title || 'New tab' }), h('small', { textContent: hostOf(a.url) })), h('button', { title: 'Stop using this page', onclick: () => { $('#ctx').checked = false; syncTg(); ctxPill(); } }, svg('x'))); }
 m.on('tabs', () => { clearTimeout(ctxPill.t); ctxPill.t = setTimeout(ctxPill, 60); }); setTimeout(() => { syncTg(); ctxPill(); }, 300);
+
+// ===== Easter egg: triple-click the logo -> little ASCII coffee animation =====
+// Internet-sourced ASCII art (see renderer/coffee-ascii.js). Window-level
+// capture listener so it works for any .logo (onboarding + Settings about),
+// independent of element handlers or stopPropagation on inner content.
+(() => {
+  const COFFEE = (window.MACHA_COFFEE_ASCII && window.MACHA_COFFEE_ASCII.FRAMES) || ['( ( )\n ) )\n | | ]\n \\  /\n `-`'];
+  let clicks = 0, timer = null, playing = false;
+  const OVERLAY_ID = 'ascii-coffee';
+  const reducedMotion = () => { try { return matchMedia('(prefers-reduced-motion: reduce)').matches; } catch { return false; } };
+
+  function playCoffeeASCII() {
+    if (playing) return; playing = true;
+    document.getElementById(OVERLAY_ID)?.remove();
+    const pre = document.createElement('pre');
+    pre.className = 'ascii-coffee-art';
+    const ov = document.createElement('div');
+    ov.id = OVERLAY_ID;
+    ov.setAttribute('role', 'status');
+    ov.setAttribute('aria-live', 'polite');
+    ov.setAttribute('aria-label', 'ascii coffee animation');
+    ov.tabIndex = 0;
+    const close = h('button', { className: 'ascii-coffee-close', textContent: 'x', title: 'Close', onclick: stop });
+    const label = h('small', { className: 'ascii-coffee-label', textContent: 'macha coffee break - esc or click to close' });
+    ov.append(pre, label, close);
+    document.body.append(ov);
+    ov.addEventListener('click', e => { if (e.target === ov || e.target === pre) stop(); });
+    function onKey(e) { if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); stop(); } }
+    document.addEventListener('keydown', onKey, true);
+    ov.focus();
+
+    let i = 0;
+    const reduce = reducedMotion();
+    const frameMs = reduce ? 100000 : 240; // ~4 fps original; reduced-motion -> single static frame
+    const show = n => { pre.textContent = COFFEE[n % COFFEE.length]; };
+    show(0);
+    const iv = reduce ? null : setInterval(() => { i++; show(i); }, frameMs);
+    const total = reduce ? 4200 : 6 * frameMs + 1600; // ~7 frames + pause, or show static
+    const endTimer = setTimeout(stop, total);
+    ov._iv = iv; ov._end = endTimer; ov._onKey = onKey;
+
+    function stop() {
+      if (iv) clearInterval(iv); clearTimeout(endTimer);
+      document.removeEventListener('keydown', onKey, true);
+      ov.remove(); playing = false;
+    }
+    ov._stop = stop;
+  }
+  window.playCoffeeASCII = playCoffeeASCII;
+
+  document.addEventListener('click', e => {
+    const logo = e.target && e.target.closest ? e.target.closest('.logo') : null;
+    if (!logo) { clicks = 0; if (timer) clearTimeout(timer); timer = null; return; }
+    clicks++; if (timer) clearTimeout(timer);
+    if (clicks >= 3) { clicks = 0; if (timer) clearTimeout(timer); timer = null; playCoffeeASCII(); return; }
+    timer = setTimeout(() => { clicks = 0; timer = null; }, 600);
+  }, true); // capture phase
+})();

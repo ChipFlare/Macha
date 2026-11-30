@@ -93,7 +93,7 @@ app.whenReady().then(() => {
   win = new BrowserWindow({
     width: 1280, height: 820, minWidth: 640, minHeight: 420, backgroundColor: isDark() ? '#1b1d1a' : '#e9e4d6',
     titleBarStyle: 'hidden', titleBarOverlay: { color: isDark() ? '#1b1d1a' : '#e9e4d6', symbolColor: isDark() ? '#ecebe4' : '#1f1f1c', height: 40 },
-    icon: path.join(__dirname, 'build/ico.png'),
+    icon: path.join(__dirname, 'build/ico.ico'),
     webPreferences: { preload: path.join(__dirname, 'preload.js'), contextIsolation: true }
   });
   win.loadFile('renderer/index.html');
