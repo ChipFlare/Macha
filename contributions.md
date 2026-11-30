@@ -25,6 +25,12 @@ Thanks for your interest in Macha.
 4. Run `npm install && npm start` and verify the app still launches and behaves.
 5. Open a pull request describing what you changed and why.
 
+## Contributors
+
+- Claude <noreply@anthropic.com>
+- GitHub Copilot <223556219+Copilot@users.noreply.github.com>
+- Minusha <minushadulwan@gmail.com>
+
 ## License
 
 By contributing, you agree that your contributions are licensed under the **MIT License** (see [LICENSE](LICENSE)), the same license as the rest of the project.
