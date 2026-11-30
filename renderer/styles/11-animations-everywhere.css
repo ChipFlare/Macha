@@ -1,0 +1,7 @@
+/* ===== animations everywhere ===== */
+#panel{display:flex!important;visibility:hidden;opacity:0;transform:translateX(28px);pointer-events:none;transition:transform .3s cubic-bezier(.2,.8,.2,1),opacity .22s,visibility 0s .3s}body.p #panel{visibility:visible;opacity:1;transform:none;pointer-events:auto;transition:transform .3s cubic-bezier(.2,.8,.2,1),opacity .22s}
+#ov:not([hidden]){animation:fade .18s}#ov:not([hidden]) #card{animation:pop .24s cubic-bezier(.2,.8,.2,1)}.body:not(.q){animation:fadeUp .26s cubic-bezier(.2,.8,.2,1)}#finder:not([hidden]){animation:fade .15s}#finder:not([hidden]) #fq,#finder:not([hidden]) #fl{animation:pop .2s cubic-bezier(.2,.8,.2,1)}
+#sug:not([hidden]){animation:fadeUp .16s}#emo,#cm{animation:pop .16s cubic-bezier(.2,.8,.2,1)}.tile{transition:transform .15s,background .15s}.tile:hover{transform:translateY(-2px)}.row{transition:background .15s,color .15s}button{transition:background .15s,color .15s,transform .1s}button:active{transform:scale(.95)}
+#spname{animation:none}.chip{transition:background .15s,box-shadow .15s}.set,.it{transition:background .15s}.sw3,.sw3::after{transition:all .22s cubic-bezier(.2,.8,.2,1)}.btn{transition:filter .15s,transform .1s,background .15s}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+#panel .ctx{gap:8px;margin:0;height:20px}#panel .ctx input{width:15px;height:15px;padding:0;border-radius:4px;accent-color:var(--acc);flex:none}

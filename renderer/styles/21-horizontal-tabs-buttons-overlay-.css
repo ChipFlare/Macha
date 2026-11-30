@@ -1,0 +1,13 @@
+/* horizontal tabs: buttons overlay instead of reserving space */
+body.top .row{position:relative;gap:8px;padding:0 10px 0 9px}body.top .row .pinb,body.top .row .xb,body.top .row .aud{display:none!important}
+body.top .row:hover .xb{display:grid!important;position:absolute;right:4px;top:50%;transform:translateY(-50%);background:var(--sel);width:22px;height:22px}body.top .row .aud{display:grid!important;position:static}
+body.top .row span{padding-right:2px;-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent)}body.top .cb-always .row .xb{display:grid!important}
+#welcome .chip.on{background:var(--acc)!important;color:#fff!important}
+.logo img{width:100%;height:100%;object-fit:cover;border-radius:inherit;display:block}
+.logo:has(img){background:none}
+#welcome .logo:has(img){box-shadow:0 12px 40px rgba(0,0,0,.25)}
+#ascii-coffee{position:fixed;inset:0;z-index:2147483647;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:rgba(0,0,0,.72);cursor:pointer}
+#ascii-coffee .ascii-coffee-art{font-family:ui-monospace,Consolas,"Courier New",monospace;font-size:18px;line-height:1.2;color:#e8e6df;background:#1d1e1c;border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:18px 24px;margin:0;white-space:pre;box-shadow:0 12px 48px rgba(0,0,0,.5)}
+#ascii-coffee .ascii-coffee-label{color:#e8e6df;opacity:.75;font:12px system-ui,sans-serif}
+#ascii-coffee .ascii-coffee-close{position:absolute;top:16px;right:18px;width:32px;height:32px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font:16px system-ui;cursor:pointer}
+#ascii-coffee .ascii-coffee-close:hover{background:rgba(255,255,255,.24)}

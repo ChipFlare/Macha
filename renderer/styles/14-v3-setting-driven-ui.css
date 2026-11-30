@@ -1,0 +1,12 @@
+/* ===== v3: setting-driven UI ===== */
+body{font-family:var(--font,"Segoe UI Variable Text","Segoe UI",system-ui,sans-serif);font-size:var(--fs,14px)}
+.row{height:var(--rowh,38px);border-radius:var(--rowr,10px);font-size:var(--fs,14px)}#pill{border-radius:var(--pillr,11px)}
+#frame{border-radius:var(--rad,12px);right:var(--gap,8px);bottom:var(--gap,8px)}body.top #frame{left:var(--gap,8px)}body.c #frame{left:var(--gap,8px)}body.p #frame,body.edge.p #frame{right:calc(var(--pw,316px) + 16px)}body.edge #frame{right:0;bottom:0}body.edge.p #frame{right:calc(var(--pw,316px) + 16px)}
+#panel{width:var(--pw,316px)}#pins{grid-template-columns:repeat(var(--pcols,3),1fr)}
+.nofav .row .fav{display:none}.cb-never .xb{display:none}.cb-always .row .xb{visibility:visible}.nopin .pinb{display:none!important}.nospace #spname{display:none}.nontr #list>.row:first-child{display:none}
+.h-hist #bLib,.h-dl #bDl,.h-set #bSet,.h-read [data-act=reader],.h-shield #shield,.h-ai [data-act=panel]{display:none!important}
+.noanim *,.noanim *::before,.noanim *::after{animation:none!important;transition:none!important}.noshadow #frame{box-shadow:none}.centeraddr #addr{text-align:center}
+.hc{--dim:color-mix(in srgb,var(--fg) 88%,var(--bg));--hov:color-mix(in srgb,var(--fg) 14%,transparent)}.hc .row,.hc .tile,.hc #pill,.hc .fld,.hc .chip{outline:1px solid color-mix(in srgb,var(--fg) 55%,transparent)}
+.focusring :focus-visible{outline:2px solid var(--acc)!important;outline-offset:2px}
+.aud{width:22px!important;height:22px!important;visibility:visible!important;color:var(--acc)!important}.aud svg{width:14px;height:14px}
+#sug .sx{width:22px;height:22px;visibility:hidden;margin-left:auto}#sug .row:hover .sx{visibility:visible}#sug .sx svg{width:13px;height:13px}

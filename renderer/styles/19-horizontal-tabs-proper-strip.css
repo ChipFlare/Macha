@@ -1,0 +1,4 @@
+/* ===== horizontal tabs: proper strip ===== */
+body.top #list>.row:first-child{order:99;flex:none;width:34px;min-width:34px;padding:0;justify-content:center;border-radius:9px;gap:0}body.top #list>.row:first-child span{display:none}
+body.top .row{flex:0 1 210px;min-width:44px}body.top .row .xb{margin-left:auto}body.top #list{gap:2px;align-items:flex-end}
+body.top.compact #pill{flex:0 1 480px;margin:0 auto;width:auto}body.top #top{flex:none}body.top #foot{margin-left:0}

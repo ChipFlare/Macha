@@ -1,0 +1,7 @@
+/* --- polish: no sidebar animation glitches, card frame, refined rows --- */
+.row{animation:none}.row.fresh{animation:pop .18s ease-out}@keyframes pop{from{opacity:0}}
+body{font-family:"Segoe UI Variable Text","Segoe UI",system-ui,sans-serif}
+#frame{position:fixed;left:var(--sw,244px);top:40px;right:8px;bottom:8px;border-radius:12px;background:var(--card);box-shadow:0 1px 4px rgba(0,0,0,.14),0 0 0 1px rgba(0,0,0,.05)}
+body.top #frame{left:8px;top:84px}body.c #frame{left:8px}body.p #frame{right:332px}body.edge #frame{border-radius:0;box-shadow:none;right:0;bottom:0}body.edge.p #frame{right:332px}
+#pill{height:36px;border-radius:11px;box-shadow:inset 0 0 0 1px var(--hov)}.row{height:38px;border-radius:10px;font-size:13.5px}.row.active{box-shadow:0 1px 2px rgba(0,0,0,.08)}
+#spname{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--dim);padding:14px 10px 6px}#foot{padding-top:10px}.tile{height:56px;border-radius:14px}

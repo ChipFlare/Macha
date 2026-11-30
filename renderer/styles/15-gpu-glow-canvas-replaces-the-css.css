@@ -1,0 +1,2 @@
+/* GPU glow canvas replaces the CSS glow when WebGL works */
+#glowcv{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:7}body.glgl #frame::before,body.glgl #frame::after,body.glgl #panel::before,body.glgl .pf::before{display:none}

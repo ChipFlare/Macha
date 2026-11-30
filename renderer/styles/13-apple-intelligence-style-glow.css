@@ -1,0 +1,13 @@
+/* ===== Apple-Intelligence style glow ===== */
+@property --a{syntax:'<angle>';inherits:false;initial-value:0deg}@keyframes spinA{to{--a:360deg}}
+body.agent #frame{animation:none!important}
+#frame::before,#panel::before,.pf::before{content:"";position:absolute;pointer-events:none;border-radius:inherit;opacity:0;transition:opacity .6s;background:conic-gradient(from var(--a),#ff4d8d,#ff9f43,#ffd93d,#4ade80,#38bdf8,#818cf8,#c084fc,#ff4d8d);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:spinA 4.5s linear infinite}
+#frame::before{inset:-4px;padding:4px;filter:blur(9px)}#frame::after{content:"";position:absolute;inset:-1.5px;padding:1.5px;border-radius:inherit;opacity:0;transition:opacity .6s;background:conic-gradient(from var(--a),#ff4d8d,#ff9f43,#ffd93d,#4ade80,#38bdf8,#818cf8,#c084fc,#ff4d8d);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:spinA 4.5s linear infinite;pointer-events:none}
+body.agent #frame::before{opacity:1}body.agent #frame::after{opacity:1}
+#panel::before{inset:-3px;padding:4px;filter:blur(8px)}body.ai-busy #panel::before{opacity:.95}
+.pf{position:relative}.pf::before{inset:-2px;padding:2px;border-radius:22px}.pf:focus-within::before,body.ai-busy .pf::before{opacity:1}
+.wf-p i{background:linear-gradient(90deg,#ff4d8d,#ff9f43,#ffd93d,#4ade80,#38bdf8,#c084fc);background-size:300% 100%;animation:flow 3s linear infinite}@keyframes flow{to{background-position:-300% 0}}
+.st.think .tx2 b{background:linear-gradient(90deg,#ff4d8d,#ff9f43,#38bdf8,#c084fc,#ff4d8d);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 2.4s linear infinite}
+.wf:not(.done):not(.stopped) .spin{border-color:transparent;background:conic-gradient(from var(--a),#ff4d8d,#ff9f43,#ffd93d,#4ade80,#38bdf8,#c084fc,#ff4d8d);animation:spinA 1.6s linear infinite;-webkit-mask:radial-gradient(circle,transparent 5px,#000 6px);mask:radial-gradient(circle,transparent 5px,#000 6px)}
+.orb{background:conic-gradient(from var(--a),#ff4d8d,#ff9f43,#ffd93d,#4ade80,#38bdf8,#818cf8,#c084fc,#ff4d8d)!important;animation:spinA 6s linear infinite!important;filter:blur(7px)!important;opacity:.9}
+.stth{display:block;width:100%;max-width:240px;border-radius:8px;margin-top:6px;box-shadow:0 0 0 1px var(--hov);animation:rise .4s cubic-bezier(.2,.8,.2,1)}.tx2 .d1{color:var(--dim)}

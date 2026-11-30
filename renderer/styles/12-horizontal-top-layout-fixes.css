@@ -1,0 +1,5 @@
+/* ===== horizontal (top) layout fixes ===== */
+body.top #panel{top:84px}body.top #side{z-index:2}body.top .tile{width:36px;height:30px;aspect-ratio:auto;border-radius:9px;flex:none}body.top .tile .fav,body.top .tile .fav svg{width:18px;height:18px}
+body.top #top [data-act=vertical]{display:none}body.top #pill{min-width:160px}body.top #foot{flex:none;gap:2px;padding:0;border:0;margin-left:4px}body.top #spaces button{width:30px;height:30px}body.top #addSp{display:grid}
+body.top #list .row{min-width:48px}body.top .row span{min-width:0}body.top .row .pinb{display:none}body.top .row:hover .pinb{display:grid}body.top #pins:empty{display:none}body.top.dragging #pins{min-width:110px;min-height:30px;height:34px;border-width:1.5px;margin:0}
+body.top.c #side{display:flex}

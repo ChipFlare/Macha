@@ -1,0 +1,6 @@
+/* ===== agent connection (real logos) ===== */
+.ti img{width:46px;height:46px;display:block}.ti-claude{background:#d97757!important}.ti-claude img{filter:brightness(0) invert(1)}.ti-openai{background:#fff!important;color:#111!important}.ti-gemini{background:#fff!important}.ti-custom{background:#3a3d42!important}
+.tile2{border-radius:18px!important}.tile2:hover .ti{transform:translateY(-2px)}.ti{transition:transform .15s}.tile2 small{min-height:14px}
+.agentf{width:100%!important;max-width:440px!important;margin:0 auto;gap:14px}.agentf .frm{background:var(--in);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:12px;text-align:left}.agentf .frm label{display:flex;flex-direction:column;gap:4px}.agentf .frm label>small{font-size:12px;font-weight:500}
+.keyrow{display:flex;gap:8px}.keyrow .fld{flex:1}.frow{display:flex;align-items:center;justify-content:space-between;gap:10px}.lnk{color:var(--acc);font-size:13px;cursor:default;text-decoration:underline}.status{min-height:16px}.status.ok{color:#2e9b57}.status.bad{color:#d9534f}
+#welcome .agentf .frm{background:#1b1c1f}#welcome .fld{background:#2a2c30}

@@ -1,0 +1,7 @@
+/* onboarding image previews */
+.pvimgw{position:relative;width:560px;flex:none;border-radius:14px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.08)}.pvimg{display:block;width:100%;height:auto}
+.tintov{position:absolute;mix-blend-mode:multiply;opacity:.5;pointer-events:none}.drwov{position:absolute;background-size:90px;opacity:.8;pointer-events:none}
+#welcome .look{gap:28px!important}#welcome .look .opts{width:300px;padding:14px 16px!important;display:flex!important;flex-direction:column;gap:6px}#welcome .look .opts .set{padding:8px 0;background:none;gap:8px}
+#welcome .imgs{gap:8px;flex-wrap:nowrap}#welcome .imgopt{padding:4px}#welcome .imgopt img{width:126px}#welcome .imgopt.on{background:rgba(255,255,255,.1);border-color:#3b82f6}#welcome .imgopt small{color:#f4f4f2;font-size:12px}
+.body>*{flex:none}.m3card{flex:none}.lt{flex:1}
+.chip.on{color:var(--fg)!important}

@@ -1,0 +1,4 @@
+/* Arc-style pinned squares */
+#pins{grid-template-columns:repeat(3,1fr);gap:6px}.tile{height:auto;aspect-ratio:1/1;border-radius:16px;background:var(--in)}.tile .fav{width:30px;height:30px;border-radius:8px}.tile .fav svg{width:26px;height:26px}.tile.loading .fav{opacity:.55}
+body.dragging #pins{display:grid!important;min-height:76px;border:2px dashed var(--acc);border-radius:16px;margin-bottom:8px}body.dragging #pins:empty::after{content:"Drop here to pin";grid-column:1/-1;place-self:center;color:var(--dim);font-size:12px}
+#cm{position:fixed;z-index:50;width:188px;background:var(--card);border-radius:14px;padding:6px;box-shadow:0 10px 36px rgba(0,0,0,.3),0 0 0 1px var(--hov);display:flex;flex-direction:column}#cm button{width:100%;height:36px;justify-content:flex-start;padding:0 12px;display:flex;align-items:center;color:var(--fg);font-size:13.5px;border-radius:9px}#cm button:hover{background:var(--hov)}

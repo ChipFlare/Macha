@@ -1,0 +1,11 @@
+/* ===== spotlight bar ===== */
+#spot{position:fixed;inset:0;z-index:12;background:rgba(10,12,10,.38);display:flex;justify-content:center;padding-top:15vh}#spot[hidden]{display:none}
+#spot:not([hidden]){animation:fade .16s}#spot:not([hidden]) .sp-box{animation:pop .22s cubic-bezier(.2,.8,.2,1)}
+.sp-box{width:min(680px,92vw);align-self:flex-start;background:var(--card);border-radius:22px;box-shadow:0 30px 80px rgba(0,0,0,.42),0 0 0 1px var(--hov);overflow:hidden;user-select:none}
+.sp-in{display:flex;align-items:center;gap:12px;padding:0 20px;height:64px;border-bottom:1px solid var(--hov)}.sp-ic svg{width:22px;height:22px}
+#spq{flex:1;height:100%;border:0;background:none;color:var(--fg);font-size:19px;outline:0;user-select:text;min-width:0}#spq::placeholder{color:var(--dim)}
+#spmode{font-size:12px;color:var(--dim);background:var(--hov);border-radius:12px;padding:4px 10px;white-space:nowrap}
+#spl{max-height:min(54vh,420px);overflow:auto;padding:8px}.sp-row{display:flex;align-items:center;gap:12px;height:50px;padding:0 12px;border-radius:12px;cursor:default}.sp-row.sel{background:var(--md-sec)}
+.sp-row .fav{width:22px;height:22px;border-radius:6px}.sp-row .fav svg{width:18px;height:18px}.sp-t{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25}.sp-t b{font-weight:500;font-size:14.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sp-t small{font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sp-r{font-size:12px;color:var(--dim);white-space:nowrap}.sp-row .sx{visibility:hidden;width:24px;height:24px}.sp-row:hover .sx{visibility:visible}
+.sp-foot{display:flex;gap:18px;padding:10px 20px;border-top:1px solid var(--hov);font-size:12px;color:var(--dim)}kbd{font:11px ui-monospace,Consolas,monospace;background:var(--hov);border-radius:5px;padding:2px 6px;margin-right:4px}

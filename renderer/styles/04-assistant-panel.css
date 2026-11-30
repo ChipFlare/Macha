@@ -1,0 +1,6 @@
+/* assistant panel */
+#panel{padding:12px;gap:10px}.ph{display:flex;align-items:center;gap:6px}.pt{flex:1;text-align:center;display:flex;flex-direction:column;line-height:1.25}.pt small{font-size:11px}
+#chat .empty{margin:auto;display:flex;flex-direction:column;gap:8px;align-items:center;text-align:center}#chat .empty .chip{width:auto;max-width:100%}
+.msg{padding:9px 13px;border-radius:16px;font-size:13.5px}.msg.u{border-bottom-right-radius:5px}.msg.a{border-bottom-left-radius:5px;background:var(--hov)}
+.dots3{display:flex;gap:4px;padding:12px 14px}.dots3 i{width:6px;height:6px;border-radius:50%;background:var(--dim);animation:bn 1s infinite}.dots3 i:nth-child(2){animation-delay:.15s}.dots3 i:nth-child(3){animation-delay:.3s}@keyframes bn{50%{transform:translateY(-4px);opacity:.5}}
+.pf{display:flex;gap:6px}.pf input{flex:1;height:38px;border:0;border-radius:19px;background:var(--in);padding:0 16px;color:var(--fg);outline:0;user-select:text}#send{background:var(--acc);color:#fff;border-radius:50%;width:38px;height:38px}#send:hover{background:var(--acc);color:#fff}
